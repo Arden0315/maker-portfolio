@@ -1,0 +1,374 @@
+{
+    "noun": {
+        "1st": {
+            "m": {
+                "sg": {
+                    "nom": "a",
+                    "gen": "ae",
+                    "dat": "ae",
+                    "acc": "am",
+                    "abl": "a"
+                },
+                "pl": {
+                    "nom": "ae",
+                    "gen": "arum",
+                    "dat": "is",
+                    "acc": "as",
+                    "abl": "is"
+                }
+            },
+            "f": {
+                "sg": {
+                    "nom": "a",
+                    "gen": "ae",
+                    "dat": "ae",
+                    "acc": "am",
+                    "abl": "a"
+                },
+                "pl": {
+                    "nom": "ae",
+                    "gen": "arum",
+                    "dat": "is",
+                    "acc": "as",
+                    "abl": "is"
+                }
+            }
+        },
+        "2nd": {},
+        "3rd": {},
+        "3rd-i": {},
+        "4th": {},
+        "5th": {},
+        "irregular": {}
+    },
+    "pronoun": {
+        "personal": {
+            "1st": {
+                "sg": {
+                    "nom": "ego",
+                    "gen": "mei",
+                    "dat": "mihi",
+                    "acc": "me",
+                    "abl": "me"
+                },
+                "pl": {
+                    "nom": "nos",
+                    "gen": "nostri",
+                    "dat": "nobis",
+                    "acc": "nos",
+                    "abl": "nobis"
+                }
+            },
+            "2nd": {
+                "sg": {
+                    "nom": "tu",
+                    "gen": "tui",
+                    "dat": "tibi",
+                    "acc": "te",
+                    "abl": "te"
+                },
+                "pl": {
+                    "nom": "vos",
+                    "gen": "vestri",
+                    "dat": "vobis",
+                    "acc": "vos",
+                    "abl": "vobis"
+                }
+            },
+            "3rd": {
+                "m": {
+                    "sg": {
+                        "nom": "is",
+                        "gen": "eius",
+                        "dat": "ei",
+                        "acc": "eum",
+                        "abl": "eo"
+                    },
+                    "pl": {
+                        "nom": "ei",
+                        "gen": "eorum",
+                        "dat": "eis",
+                        "acc": "eos",
+                        "abl": "eis"
+                    }
+                },
+                "f": {
+                    "sg": {
+                        "nom": "ea",
+                        "gen": "eius",
+                        "dat": "ei",
+                        "acc": "eam",
+                        "abl": "ea"
+                    },
+                    "pl": {
+                        "nom": "eae",
+                        "gen": "earum",
+                        "dat": "eis",
+                        "acc": "eas",
+                        "abl": "eis"
+                    }
+                },
+                "n": {
+                    "sg": {
+                        "nom": "id",
+                        "gen": "eius",
+                        "dat": "ei",
+                        "acc": "id",
+                        "abl": "eo"
+                    },
+                    "pl": {
+                        "nom": "ea",
+                        "gen": "eorum",
+                        "dat": "eis",
+                        "acc": "ea",
+                        "abl": "eis"
+                    }
+                }
+            }
+        }
+    },
+    "verb": {
+        "1st": {
+            "present": {
+                "active": {
+                    "indicative": {
+                        "sg": {
+                            "1st": "o",
+                            "2nd": "as",
+                            "3rd": "at"
+                        },
+                        "pl": {
+                            "1st": "amus",
+                            "2nd": "atis",
+                            "3rd": "ant"
+                        }
+                    },
+                    "subjunctive": {
+                        "sg": {
+                            "1st": "em",
+                            "2nd": "es",
+                            "3rd": "et"
+                        },
+                        "pl": {
+                            "1st": "emus",
+                            "2nd": "etis",
+                            "3rd": "ent"
+                        }
+                    },
+                    "imperative": {
+                        "sg": {
+                            "2nd": "a"
+                        },
+                        "pl": {
+                            "2nd": "ate"
+                        }
+                    },
+                    "infinitive": "are"
+                },
+                "passive": {
+                    "indicative": {
+                        "sg": {
+                            "1st": "or",
+                            "2nd": "aris",
+                            "3rd": "atur"
+                        },
+                        "pl": {
+                            "1st": "amur",
+                            "2nd": "amini",
+                            "3rd": "antur"
+                        }
+                    },
+                    "subjunctive": {
+                        "sg": {
+                            "1st": "er",
+                            "2nd": "eris",
+                            "3rd": "etur"
+                        },
+                        "pl": {
+                            "1st": "emur",
+                            "2nd": "emini",
+                            "3rd": "entur"
+                        }
+                    },
+                    "imperative": {
+                        "sg": {
+                            "2nd": "are"
+                        },
+                        "pl": {
+                            "2nd": "amini"
+                        }
+                    },
+                    "infinitive": "ari"
+                }
+            },
+            "imperfect": {
+                "active": {
+                    "indicative": {
+                        "sg": {
+                            "1st": "abam",
+                            "2nd": "abas",
+                            "3rd": "abat"
+                        },
+                        "pl": {
+                            "1st": "abamus",
+                            "2nd": "abatis",
+                            "3rd": "abant"
+                        }
+                    },
+                    "subjunctive": {
+                        "sg": {
+                            "1st": "arem",
+                            "2nd": "ares",
+                            "3rd": "aret"
+                        },
+                        "pl": {
+                            "1st": "aremus",
+                            "2nd": "aretis",
+                            "3rd": "arent"
+                        }
+                    }
+                },
+                "passive": {
+                    "indicative": {
+                        "sg": {
+                            "1st": "abar",
+                            "2nd": "abaris",
+                            "3rd": "abatur"
+                        },
+                        "pl": {
+                            "1st": "abamur",
+                            "2nd": "abamini",
+                            "3rd": "abantur"
+                        }
+                    },
+                    "subjunctive": {
+                        "sg": {
+                            "1st": "arer",
+                            "2nd": "areris",
+                            "3rd": "aretur"
+                        },
+                        "pl": {
+                            "1st": "aremur",
+                            "2nd": "aremini",
+                            "3rd": "arentur"
+                        }
+                    }
+                }
+            },
+            "future": {
+                "active": {
+                    "indicative": {
+                        "sg": {
+                            "1st": "abo",
+                            "2nd": "abis",
+                            "3rd": "abit"
+                        },
+                        "pl": {
+                            "1st": "abimus",
+                            "2nd": "abitis",
+                            "3rd": "abunt"
+                        }
+                    },
+                    "imperative": {
+                        "sg": {
+                            "2nd": "ama",
+                            "3rd": "amato"
+                        },
+                        "pl": {
+                            "2nd": "amate",
+                            "3rd": "amanto"
+                        }
+                    },
+                    "infinitive": "aturus esse"
+                },
+                "passive": {
+                    "indicative": {
+                        "sg": {
+                            "1st": "abor",
+                            "2nd": "aberis",
+                            "3rd": "abitur"
+                        },
+                        "pl": {
+                            "1st": "abimur",
+                            "2nd": "abimini",
+                            "3rd": "abuntur"
+                        }
+                    },
+                    "imperative": {
+                        "sg": {
+                            "2nd": "ator",
+                            "3rd": "ator"
+                        },
+                        "pl": {
+                            "3rd": "antor"
+                        }
+                    },
+                    "infinitive": "atus iri"
+                }
+            },
+            "perfect": {},
+            "pluperfect": {},
+            "future-perfect": {}
+        },
+        "2nd": {},
+        "3rd": {},
+        "3rd-io": {},
+        "4th": {},
+        "irregular": {}
+    },
+    "adjective": {
+        "1st/2nd": {
+            "m": {
+                "sg": {
+                    "nom": "us",
+                    "gen": "i",
+                    "dat": "o",
+                    "acc": "um",
+                    "abl": "o"
+                },
+                "pl": {
+                    "nom": "i",
+                    "gen": "orum",
+                    "dat": "is",
+                    "acc": "os",
+                    "abl": "is"
+                }
+            },
+            "f": {
+                "sg": {
+                    "nom": "a",
+                    "gen": "ae",
+                    "dat": "ae",
+                    "acc": "am",
+                    "abl": "a"
+                },
+                "pl": {
+                    "nom": "ae",
+                    "gen": "arum",
+                    "dat": "is",
+                    "acc": "as",
+                    "abl": "is"
+                }
+            },
+            "n": {
+                "sg": {
+                    "nom": "um",
+                    "gen": "i",
+                    "dat": "o",
+                    "acc": "um",
+                    "abl": "o"
+                },
+                "pl": {
+                    "nom": "a",
+                    "gen": "orum",
+                    "dat": "is",
+                    "acc": "a",
+                    "abl": "is"
+                }
+            }
+        },
+        "3rd": {},
+        "comparative": {},
+        "superlative": {}
+    }
+}

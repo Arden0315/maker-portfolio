@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="author" content="Souta">
+    <meta name="theme-color" content="#121212">
+    
+    <title>Facit!!!</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <meta http-equiv="Cache-Control" content="no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+
+    <link rel="apple-touch-icon" href="favicon.png">
+    <link rel="icon" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
+</head>
+<body>
+    <div id="start-screen-container" class="screen">
+        <div class="start-title"><img src="facit.png" alt="Facit!!!" width="50%"></div>
+        <div id="splash-text" class="splash-text"></div>
+        <button id="start-button">Start Game</button>
+        <button id="leaderboard-button">Leaderboard</button>
+        <button id="settings-button">Settings</button>
+        <button id="about-button">Cool Stuff</button>
+        <button id="lexicon-button">Lexicon</button>
+    </div>
+    <div id="settings-screen-container" class="screen" style="display: none;">
+        <div class="settings-container">
+            <label for="num-questions">Number of Questions:</label>
+            <input type="number" id="num-questions" value="10" min="1" max="150">
+            <div id="game-mode">
+                <label><input type="radio" name="game-mode" value="latin-to-english" checked><span>Latin to English</span></label>
+                <label><input type="radio" name="game-mode" value="english-to-latin"><span>English to Latin</span></label>
+            </div>
+            <label for="background-color">Background Color:</label>
+            <input type="color" id="background-color" value="#121212"><br>
+            <div class="checkbox-group">
+                <label for="bgm-toggle">
+                    <input type="checkbox" id="bgm-toggle" checked>
+                    <span>BGM</span>
+                </label>
+                <label for="sound-effects-toggle">
+                    <input type="checkbox" id="sound-effects-toggle" checked>
+                    <span>SFX</span>
+                </label>
+            </div>
+            <button id="save-settings">Save</button>
+        </div>
+    </div>
+    <div id="quiz-screen-container" class="screen" style="display: none;">
+        <div class="quiz-container">
+            <button id="end-quiz-button">End Quiz</button> <!-- Move this line here -->
+            <div id="question-number" class="question-number"></div>
+            <div id="question" class="question"></div>
+            <div id="part-of-speech" style="display: none;">
+                <label><input type="radio" name="part-of-speech" value="noun"><span>Noun</span></label>
+                <label><input type="radio" name="part-of-speech" value="verb"><span>Verb</span></label>
+                <label><input type="radio" name="part-of-speech" value="adjective"><span>Adjective</span></label>
+                <label><input type="radio" name="part-of-speech" value="preposition"><span>Preposition</span></label>
+                <label><input type="radio" name="part-of-speech" value="conjunction"><span>Conjunction</span></label>
+                <label><input type="radio" name="part-of-speech" value="adverb"><span>Adverb</span></label>
+            </div>
+            <div id="noun-inputs" style="display: none;">
+                <input type="text" id="genitive" placeholder="Genitive Singular">
+                <div id="gender">
+                    <label><input type="radio" name="gender" value="m"><span>Masculine</span></label>
+                    <label><input type="radio" name="gender" value="f"><span>Feminine</span></label>
+                    <label><input type="radio" name="gender" value="n"><span>Neuter</span></label>
+                </div>
+                <input type="text" id="noun-definition" placeholder="Definition">
+            </div>
+            <div id="verb-inputs" style="display: none;">
+                <input type="text" id="principal-part-2" placeholder="Principal Part 2">
+                <input type="text" id="principal-part-3" placeholder="Principal Part 3">
+                <input type="text" id="principal-part-4" placeholder="Principal Part 4">
+                <input type="text" id="verb-definition" placeholder="Definition">
+            </div>
+            <div id="adjective-inputs" style="display: none;">
+                <input type="text" id="feminine" placeholder="Feminine Singular">
+                <input type="text" id="neuter" placeholder="Neuter Singular">
+                <input type="text" id="adjective-definition" placeholder="Definition">
+            </div>
+            <div id="preposition-inputs" style="display: none;">
+                <div id="case">
+                    <label><input type="radio" name="case" value="acc"><span>Accusative</span></label>
+                    <label><input type="radio" name="case" value="abl"><span>Ablative</span></label>
+                </div>
+                <input type="text" id="preposition-definition" placeholder="Definition">
+            </div>
+            <div id="conjunction-inputs" style="display: none;">
+                <input type="text" id="conjunction-definition" placeholder="Definition">
+            </div>
+            <div id="adverb-inputs" style="display: none;">
+                <input type="text" id="adverb-definition" placeholder="Definition">
+            </div>
+            <div id="english-to-latin-noun-inputs" style="display: none;">
+                <input type="text" id="nominative" placeholder="Nominative Singular">
+                <input type="text" id="genitive-etl" placeholder="Genitive Singular">
+                <div id="gender-etl">
+                    <label><input type="radio" name="gender-etl" value="m"><span>Masculine</span></label>
+                    <label><input type="radio" name="gender-etl" value="f"><span>Feminine</span></label>
+                    <label><input type="radio" name="gender-etl" value="n"><span>Neuter</span></label>
+                </div>
+            </div>
+            <div id="english-to-latin-verb-inputs" style="display: none;">
+                <input type="text" id="principal-part-1-etl" placeholder="Principal Part 1">
+                <input type="text" id="principal-part-2-etl" placeholder="Principal Part 2">
+                <input type="text" id="principal-part-3-etl" placeholder="Principal Part 3">
+                <input type="text" id="principal-part-4-etl" placeholder="Principal Part 4">
+            </div>
+            <div id="english-to-latin-adjective-inputs" style="display: none;">
+                <input type="text" id="masculine-etl" placeholder="Masculine Singular">
+                <input type="text" id="feminine-etl" placeholder="Feminine Singular">
+                <input type="text" id="neuter-etl" placeholder="Neuter Singular">
+            </div>
+            <div id="english-to-latin-preposition-inputs" style="display: none;">
+                <div id="case-etl">
+                    <label><input type="radio" name="case-etl" value="acc"><span>Accusative</span></label>
+                    <label><input type="radio" name="case-etl" value="abl"><span>Ablative</span></label>
+                </div>
+                <input type="text" id="preposition-etl" placeholder="Preposition">
+            </div>
+            <div id="english-to-latin-conjunction-inputs" style="display: none;">
+                <input type="text" id="conjunction-etl" placeholder="Conjunction">
+            </div>
+            <div id="english-to-latin-adverb-inputs" style="display: none;">
+                <input type="text" id="adverb-etl" placeholder="Adverb">
+            </div>
+            <button id="submit-answer">Submit Answer</button>
+        </div>
+    </div>
+    <div id="results-screen-container" class="screen" style="display: none;">
+        <div class="results"></div>
+        <button id="review-button">Review</button>
+        <button id="submit-score-button">Submit Score</button>
+        <button id="restart-game">Restart Game</button>
+        <button id="home-button">Home</button>
+    </div>
+
+    <div id="score-submission-screen" class="screen" style="display: none;">
+        <div class="score-submission-container">
+            <h2>Submit Your Score</h2>
+            <input type="text" id="player-name" placeholder="Enter your name">
+            <button id="submit-score">Submit</button>
+            <button id="cancel-submit-score">Cancel</button>
+        </div>
+    </div>
+    <div id="review-screen-container" class="screen" style="display: none;">
+        <h2>Review Incorrect Questions</h2>
+        <div id="review-content"></div>
+        <button id="back-from-review-button">Back to Results</button>
+    </div>
+    <div id="about-screen-container" class="screen" style="display: none;">
+        <div class="about-container">
+            <h1>Audite Discipuli!!!</h1>
+            <h2>How do I reach out, about an error or otherwise?</h2>
+            <a href="https://forms.gle/AYh1VanLRPUEvRYJ6">Contact us</a>
+            <h2>What are the latest updates?</h2>
+            <p>2024/12/10: Added indications of i-stem and terminations
+            <br>2024/12/8: Updated About section, adjusted lexicon to include transitivity
+            <br>2024/12/7: Updated About section
+            <br>2024/12/6: New BGM and SFX choices, accepted masculine form of 4th principal part, fixed all known vocabulary errors, updated to real-time scoring
+            <br>2024/12/5: Released! Added background color option
+            <br>2024/12/14: Added this message.</p>
+            <h2>What is Facit?</h2>
+            <p>Facit!!! is a Latin learning game designed to help you practice and improve your Latin vocabulary and grammar skills.</p>
+            <p>Discipuli, this game is designed to let you retain (or learn) all the Latin I knowledge. <br>It is up to you whether you want to practice using it, but there will be great (not necessarily good) things awaiting you in Latin II however you choose.<br>There may or may not be a $50.00 gift card giveaway to whoever practices the most Latin during the off season! Vita bona erit!</p>
+            <p>Contributors: <br>Souta Kidosaki - CTO, CMO, and pest control<br>Arden Lu - CDO and manual labor<br>Eu Park - CAO and creative works<br>Joshua Hyun - CEO and free rider (for now)<br>Meg Merlino - Voice Actress and magister<br>Tom Bloom - Voice Actor, magister alter, and for rejecting Souta from Latin II <br>and transferring Arden to Latin I because Spanish I was full, making this project possible<br>Latin I class - for providing information and demand (exempli gratia "What is a verb?")<br>Romulus et Remus - for founding the city that makes this language vibrant</p>
+            <h2>What are some helpful Latin resources?</h2>
+            <p><a href="https://docs.google.com/document/d/1FvL9Q4X6nY8Stfp1cNooZzOhDPjwCb4wayRayIwtGtI/">Tom Bloom's Latin Glossary</a>: A comprehensive dictionary for all uses<br><a href="https://www.latin-is-simple.com">Latin is Simple Dictionary</a>: This can translate from Latin to English and English to Latin, but pay attention to the accuracy of the entries as everyone can edit.<br></p>
+            <p>Wheelock's Latin: A comprehensive textbook that teaches you grammar enough to get you past Latin III. We have covered Chapters 1-8, 10, 14, 16, 18, 21, 25 and parts of Chapters 11, 13, 20, and 22. It also has its accompanied exercises and readings.<br>Lingua Latina Per Se Illustrata: A purely Latin textbook that teaches you Latin using a hands-on style. It differs considerably from the method we use to learn Latin, so you have to start from the beginning.<br>Fabulae Syrae: A Latin reader (collection of short stories) designed to accompany Lingua Latina, but can be used as reading exercise on its own.<br>Latin for the New Millenium: The textbook that we use! We have went through Chapters 1-14. Feel free to continue!</p>
+            <p>Nota bene: <b>We will NOT be using any of these textbooks in Latin II or III.</b> However, continuing on your own will make your life significantly easier!<br>Be mindful that these textbooks go over content in slightly different orders, so do not easily overlook a section!<br>These textbooks cost money, but there are pirated versions online. Please definitely do not use them.</p>
+            <h2>Nitty Gritty Details</h2>
+            <h3>Latin to English</h3>
+            <p>You'll receive a Latin word. You'll first need to determine the part of speech, then proceed according to the following:<br>Nouns: enter the genitive singular form (in plural only forms, genitive plural), choose the correct gender, and if you could enter the definition for us, that would be greatly appreciated!<br>Verbs: enter the 2nd, 3rd, and 4th principal parts and the definition as well. <b>If a prinicpal part does not exist, please leave it blank.</b> Both the masculine and neuter forms are accepted for 4th principal part.<br>Adjectives: enter the feminine and neuter nominative singular forms and the definition.<br>Prepositions: select the case the word takes and enter the definition.<br>Conjunctions and Adverbs: enter the definition.</p>
+            <p>While entering the definition, enter the definition that <b>best fits the context given</b>. Keep in mind that <b>only one definition is required</b>. Usually they will be one word long. Omit the "to" in verb definitions.</p>
+            <h3>English to Latin</h3>
+            <p>You will receive all English translations of a Latin word, as well as the corresponding blanks that indicate the part of speech. Fill in the blanks with the Latin forms.</p>
+            <h2>But what is facit?</h2>
+            <p>Facit is the third person singular present active indicative form of <i>facio, facere, feci, factum</i>, meaning "to make" or "to do". It also has a very cool singular imperative, which is...</p>
+            <h2>Fac!!!</h2>
+            <button id="back-from-about-button">Back</button>
+        </div>
+    </div>
+    <div id="leaderboard-screen-container" class="screen" style="display: none;">
+        <h2>Leaderboard</h2>
+        <p>$50.00 is granted for No.1!<br>+<br>100pts = $1.00</p>
+        <div id="leaderboard-content"></div>
+        <button id="back-from-leaderboard-button">Back</button>
+    </div>
+    <div id="lexicon-screen-container" class="screen" style="display: none;">
+        <h2>Lexicon</h2>
+        <div id="lexicon-content"></div>
+        <button id="back-from-lexicon-button">Back</button>
+    </div>
+    <script src="main.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js').then(function(registration) {
+                console.log('Service Worker registered with scope:', registration.scope);
+            }).catch(function(error) {
+                console.log('Service Worker registration failed:', error);
+            });
+        }
+    </script>
+</body>
+</html>

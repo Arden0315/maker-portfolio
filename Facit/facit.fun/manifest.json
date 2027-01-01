@@ -1,0 +1,29 @@
+{
+    "name": "Facit",
+    "short_name": "Facit",
+    "start_url": ".",
+    "display": "standalone",
+    "id": "facit",
+    "dir": "auto",
+    "lang": "en",
+    "categories": [
+        "education",
+        "game",
+        "productivity"
+    ],
+    "background_color": "#121212",
+    "theme_color": "#121212",
+    "description": "Facit!!!",
+    "icons": [
+        {
+            "src": "favicon.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "favicon.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

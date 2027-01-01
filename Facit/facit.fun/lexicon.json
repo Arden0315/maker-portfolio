@@ -1,0 +1,1679 @@
+{
+    "version": "1.1.8",
+    "comment": "Up to Chapter 8",
+    "noun": [
+        {
+            "definition": ["farmer"],
+            "forms": ["agricola", "agricolae"],
+            "gender": "m",
+            "declension": "1st"
+        },
+        {
+            "definition": ["spirit", "soul", "mind"],
+            "forms": ["animus", "animi"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["book"],
+            "forms": ["liber", "libri"],
+            "gender": "m",
+            "declension": "2nd",
+            "context": "Liber est bonus."
+        },
+        {
+            "definition": ["girl"],
+            "forms": ["puella", "puellae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["daughter"],
+            "forms": ["filia", "filiae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["house"],
+            "forms": ["villa", "villae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["tear"],
+            "forms": ["lacrima", "lacrimae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["nature"],
+            "forms": ["natura", "naturae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["life"],
+            "forms": ["vita", "vitae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["people"],
+            "forms": ["populus", "populi"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["field"],
+            "forms": ["ager", "agri"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["god"],
+            "forms": ["deus", "dei"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["woods", "forest"],
+            "forms": ["silva", "silvae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["land"],
+            "forms": ["terra", "terrae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["road"],
+            "forms": ["via", "viae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["friend"],
+            "forms": ["amicus", "amici"],
+            "gender": "m",
+            "declension": "2nd",
+            "context": "Amicus amat puellam."
+        },
+        {
+            "definition": ["year"],
+            "forms": ["annus", "anni"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["war"],
+            "forms": ["bellum", "belli"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["sky", "heaven"],
+            "forms": ["caelum", "caeli"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["trickery", "deception", "fraud"],
+            "forms": ["dolus", "doli"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["command", "power", "authority"],
+            "forms": ["imperium", "imperii"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["woman"],
+            "forms": ["femina", "feminae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["form", "appearance", "beauty"],
+            "forms": ["forma", "formae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["fortune", "chance"],
+            "forms": ["fortuna", "fortunae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["chain", "bond", "fetter"],
+            "forms": ["vinculum", "vinculi"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["service", "kindness", "favor", "benefit"],
+            "forms": ["beneficium", "beneficii"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["story"],
+            "forms": ["fabula", "fabulae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["fate", "destiny", "death"],
+            "forms": ["fatum", "fati"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["shadow", "shade", "ghost"],
+            "forms": ["umbra", "umbrae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["money"],
+            "forms": ["pecunia", "pecuniae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["word"],
+            "forms": ["verbum", "verbi"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["help", "aid"],
+            "forms": ["auxilium", "auxilii"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["cause", "reason", "lawsuit"],
+            "forms": ["causa", "causae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["plan", "advice"],
+            "forms": ["consilium", "consilii"],
+            "gender": "n",
+            "declension": "2nd",
+            "context": "Do consilium agricolae."
+        },
+        {
+            "definition": ["council"],
+            "forms": ["consilium", "consilii"],
+            "gender": "n",
+            "declension": "2nd",
+            "context": "Consilium non dat imperium populo."
+        },
+        {
+            "definition": ["arms", "weapons"],
+            "forms": ["arma", "armorum"],
+            "gender": "n",
+            "declension": "2nd",
+            "special": "plural"
+        },
+        {
+            "definition": ["camp", "camps"],
+            "forms": ["castra", "castrorum"],
+            "gender": "n",
+            "declension": "2nd",
+            "special": "plural"
+        },
+        {
+            "definition": ["boy"],
+            "forms": ["puer", "pueri"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["kingdom", "royal power"],
+            "forms": ["regnum", "regni"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["man"],
+            "forms": ["vir", "viri"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["pain", "grief", "suffering"],
+            "forms": ["dolor", "doloris"],
+            "gender": "m",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["brother"],
+            "forms": ["frater", "fratris"],
+            "gender": "m",
+            "declension": "3rd-i"
+        },
+        {
+            "definition": ["eye"],
+            "forms": ["oculus", "oculi"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["peace"],
+            "forms": ["pax", "pacis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["fear"],
+            "forms": ["timor", "timoris"],
+            "gender": "m",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["leader", "general"],
+            "forms": ["dux", "ducis"],
+            "gender": "m",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["anger", "wrath", "rage"],
+            "forms": ["ira", "irae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["letter", "written communication"],
+            "forms": ["epistula", "epistulae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["horse"],
+            "forms": ["equus", "equi"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["law"],
+            "forms": ["lex", "legis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["custom", "practice", "habit"],
+            "forms": ["mos", "moris"],
+            "gender": "m",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["punishment", "penalty"],
+            "forms": ["poena", "poenae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["strength", "courage"],
+            "forms": ["fortitudo", "fortitudinis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["mother"],
+            "forms": ["mater", "matris"],
+            "gender": "f",
+            "declension": "3rd-i"
+        },
+        {
+            "definition": ["old man"],
+            "forms": ["senex", "senis"],
+            "gender": "m",
+            "declension": "3rd-i"
+        },
+        {
+            "definition": ["sister"],
+            "forms": ["soror", "sororis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["person", "human", "man"],
+            "forms": ["homo", "hominis"],
+            "gender": "m",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["king"],
+            "forms": ["rex", "regis"],
+            "gender": "m",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["voice"],
+            "forms": ["vox", "vocis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["mind"],
+            "forms": ["mens", "mentis"],
+            "gender": "f",
+            "declension": "3rd-i"
+        },
+        {
+            "definition": ["mountain", "hill"],
+            "forms": ["mons", "montis"],
+            "gender": "m",
+            "declension": "3rd-i"
+        },
+        {
+            "definition": ["death"],
+            "forms": ["mors", "mortis"],
+            "gender": "f",
+            "declension": "3rd-i"
+        },
+        {
+            "definition": ["finger"],
+            "forms": ["digitus", "digiti"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["gift", "present"],
+            "forms": ["donum", "doni"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["kind", "family", "clan", "nation", "people"],
+            "forms": ["gens", "gentis"],
+            "gender": "f",
+            "declension": "3rd-i"
+        },
+        {
+            "definition": ["soldier"],
+            "forms": ["miles", "militis"],
+            "gender": "m",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["oracle"],
+            "forms": ["oraculum", "oraculi"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["foot"],
+            "forms": ["pes", "pedis"],
+            "gender": "m",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["origin", "descent", "kind", "lineage"],
+            "forms": ["genus", "generis"],
+            "gender": "n",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["enemy", "public enemy", "stranger"],
+            "forms": ["hostis", "hostis"],
+            "gender": "m",
+            "declension": "3rd-i"
+        },
+        {
+            "definition": ["night"],
+            "forms": ["nox", "noctis"],
+            "gender": "f",
+            "declension": "3rd-i"
+        },
+        {
+            "definition": ["time"],
+            "forms": ["tempus", "temporis"],
+            "gender": "n",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["spouse", "husband"],
+            "forms": ["coniunx", "coniugis"],
+            "gender": "m",
+            "declension": "3rd",
+            "context": "Coniunx est bonus."
+        },
+        {
+            "definition": ["spouse", "wife"],
+            "forms": ["coniunx", "coniugis"],
+            "gender": "f",
+            "declension": "3rd",
+            "context": "Coniunx est bona."
+        },
+        {
+            "definition": ["sea"],
+            "forms": ["mare", "maris"],
+            "gender": "n",
+            "declension": "3rd-i"
+        },
+        {
+            "definition": ["name"],
+            "forms": ["nomen", "nominis"],
+            "gender": "n",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["face", "mouth"],
+            "forms": ["os", "oris"],
+            "gender": "n",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["work", "effort"],
+            "forms": ["labor", "laboris"],
+            "gender": "m",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["chest", "breast", "heart"],
+            "forms": ["pectus", "pectoris"],
+            "gender": "n",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["wife", "woman", "mistress"],
+            "forms": ["mulier", "mulieris"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["speech", "address", "oration"],
+            "forms": ["oratio", "orationis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["crowd", "commotion", "disturbance"],
+            "forms": ["turba", "turbae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["rumor", "report", "fame", "reputation"],
+            "forms": ["fama", "famae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["sailor"],
+            "forms": ["nauta", "nautae"],
+            "gender": "m",
+            "declension": "1st"
+        },
+        {
+            "definition": ["fatherland", "country"],
+            "forms": ["patria", "patriae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["philosophy"],
+            "forms": ["philosophia", "philosophiae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["poet"],
+            "forms": ["poeta", "poetae"],
+            "gender": "m",
+            "declension": "1st"
+        },
+        {
+            "definition": ["gate", "entrance", "door"],
+            "forms": ["porta", "portae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["rose"],
+            "forms": ["rosa", "rosae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["sentence", "feeling", "thought", "opinion"],
+            "forms": ["sententia", "sententiae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["son"],
+            "forms": ["filius", "filii"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["number"],
+            "forms": ["numerus", "numeri"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["wisdom"],
+            "forms": ["sapientia", "sapientiae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["kiss"],
+            "forms": ["basium", "basii"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["care", "attention", "caution"],
+            "forms": ["cura", "curae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["destruction", "ruin"],
+            "forms": ["exitium", "exitii"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["teacher", "schoolmaster"],
+            "forms": ["magister", "magistri"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["delay"],
+            "forms": ["mora", "morae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["duty", "service"],
+            "forms": ["officium", "officii"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["leisure", "peace"],
+            "forms": ["otium", "otii"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["danger", "risk"],
+            "forms": ["periculum", "periculi"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["remedy", "cure"],
+            "forms": ["remedium", "remedii"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["youth", "youthfulness"],
+            "forms": ["adulescentia", "adulescentiae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["fault", "blame"],
+            "forms": ["culpa", "culpae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["glory", "fame"],
+            "forms": ["gloria", "gloriae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["goddess"],
+            "forms": ["dea", "deae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["student"],
+            "forms": ["discipulus", "discipuli"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["ambush", "plot", "treachery"],
+            "forms": ["insidia", "insidiae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["tyrant", "absolute ruler"],
+            "forms": ["tyrannus", "tyranni"],
+            "gender": "m",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["fault", "crime", "vice"],
+            "forms": ["vitium", "vitii"],
+            "gender": "n",
+            "declension": "2nd"
+        },
+        {
+            "definition": ["love"],
+            "forms": ["amor", "amoris"],
+            "gender": "m",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["song", "poem"],
+            "forms": ["carmen", "carminis"],
+            "gender": "n",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["state", "citizenship"],
+            "forms": ["civitas", "civitatis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["body"],
+            "forms": ["corpus", "corporis"],
+            "gender": "n",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["letter", "literature"],
+            "forms": ["littera", "litterae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["queen"],
+            "forms": ["regina", "reginae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["wife"],
+            "forms": ["uxor", "uxoris"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["maiden", "virgin"],
+            "forms": ["virgo", "virginis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["manliness", "courage", "virtue","excellence", "character"],
+            "forms": ["virtus", "virtutis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["abundance", "supply", "troops"],
+            "forms": ["copia", "copiae"],
+            "gender": "f",
+            "declension": "1st"
+        },
+        {
+            "definition": ["praise", "glory", "fame"],
+            "forms": ["laus", "laudis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["liberty"],
+            "forms": ["libertas", "libertatis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["reckoning", "reason", "judgement", "system", "method"],
+            "forms": ["ratio", "rationis"],
+            "gender": "f",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["writer", "author"],
+            "forms": ["scriptor", "scriptoris"],
+            "gender": "m",
+            "declension": "3rd"
+        },
+        {
+            "definition": ["victory"],
+            "forms": ["victoria", "victoriae"],
+            "gender": "f",
+            "declension": "1st"
+        }
+    ],
+    "verb": [
+        {
+            "definition": ["love"],
+            "forms": ["amo", "amare", "amavi", "amatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["have", "hold", "consider"],
+            "forms": ["habeo", "habere", "habui", "habitum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["walk"],
+            "forms": ["ambulo", "ambulare", "ambulavi", "ambulatum"],
+            "conjugation": "1st",
+            "transitive": false
+        },
+        {
+            "definition": ["ought","must","should"],
+            "forms": ["debeo", "debere", "debui", "debitum"],
+            "conjugation": "2nd",
+            "context": "Debeo ambulare."
+        },
+        {
+            "definition": ["owe"],
+            "forms": ["debeo", "debere", "debui", "debitum"],
+            "conjugation": "2nd",
+            "context": "Debeo vitam meam agricolae."
+        },
+        {
+            "definition": ["order","command"],
+            "forms": ["iubeo", "iubere", "iussi", "iussum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["give"],
+            "forms": ["do", "dare", "dedi", "datum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["live","dwell"],
+            "forms": ["habito", "habitare", "habitavi", "habitatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["hold"],
+            "forms": ["teneo", "tenere", "tenui", "tentum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["call"],
+            "forms": ["voco", "vocare", "vocavi", "vocatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["care", "take care of", "care for", "worry", "attend"],
+            "forms": ["curo", "curare","curavi", "curatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["enter"],
+            "forms": ["intro", "intrare", "intravi", "intratum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["prepare", "get ready"],
+            "forms": ["paro", "parare", "paravi", "paratum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["see"],
+            "forms": ["video", "videre", "vidi", "visum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["think", "consider", "reckon"],
+            "forms": ["puto", "putare", "putavi", "putatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["fear", "be afraid"],
+            "forms": ["timeo", "timere", "timui", ""],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["move"],
+            "forms": ["moveo", "movere", "movi", "motum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["tell"],
+            "forms": ["narro", "narrare", "narravi", "narratum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["feel pain", "suffer", "be hurt"],
+            "forms": ["doleo", "dolere", "dolui", "dolitum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["stand"],
+            "forms": ["sto", "stare", "steti", "statum"],
+            "conjugation": "1st",
+            "context": "Sto in terra."
+        },
+        {
+            "definition": ["endure"],
+            "forms": ["sto", "stare", "steti", "statum"],
+            "conjugation": "1st",
+            "context": "Sto per aspera."
+        },
+        {
+            "definition": ["be"],
+            "forms": ["sum", "esse", "fui", "futurum"],
+            "conjugation": "Irregular"
+        },
+        {
+            "definition": ["be able", "can"],
+            "forms": ["possum", "posse", "potui", ""],
+            "conjugation": "Irregular"
+        },
+        {
+            "definition": ["think"],
+            "forms": ["cogito", "cogitare", "cogitavi", "cogitatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["wait for", "await", "expect"],
+            "forms": ["exspecto", "exspectare", "exspectavi", "exspectatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["lie", "lie down", "be situated"],
+            "forms": ["iaceo", "iacere", "iacui", ""],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["answer", "respond"],
+            "forms": ["respondeo", "respondere", "respondi", "responsum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["save", "preserve", "watch over"],
+            "forms": ["servo", "servare", "servavi", "servatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["separate"],
+            "forms": ["separo", "separare", "separavi", "separatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["regard", "esteem"],
+            "forms": ["aestimo", "aestimare", "aestimavi", "aestimatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["envy", "be jealous of"],
+            "forms": ["invideo", "invidere", "invidi", "invisum"],
+            "conjugation": "2nd",
+            "case": "dat"
+        },
+        {
+            "definition": ["remain", "stay", "wait for"],
+            "forms": ["maneo", "manere", "mansi", "mansum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["say", "speak", "tell"],
+            "forms": ["dico", "dicere", "dixi", "dictum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["lead"],
+            "forms": ["duco", "ducere", "duxi", "ductum"],
+            "conjugation": "3rd",
+            "context": "Duco populum ad astra."
+        },
+        {
+            "definition": ["consider"],
+            "forms": ["duco", "ducere", "duxi", "ductum"],
+            "conjugation": "3rd",
+            "context": "Duco eam bonam causam esse."
+        },
+        {
+            "definition": ["teach", "show", "point out"],
+            "forms": ["doceo", "docere", "docui", "doctum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["send", "release", "let go"],
+            "forms": ["mitto", "mittere", "misi", "missum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["free", "acquit", "absolve", "release"],
+            "forms": ["libero", "liberare", "liberavi", "liberatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["conquer", "defeat", "overcome"],
+            "forms": ["vinco", "vincere", "vici", "victum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["decide", "determine"],
+            "forms": ["decerno", "decernere", "decrevi", "decretum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["seek", "aim", "attack", "go towards"],
+            "forms": ["peto", "petere", "petivi", "petitum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["be accustomed", "be in the habit of"],
+            "forms": ["soleo", "solere", "solui", "solitum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["believe", "trust", "entrust"],
+            "forms": ["credo", "credere", "credidi", "creditum"],
+            "conjugation": "3rd",
+            "case": "dat"
+        },
+        {
+            "definition": ["strengthen", "harden"],
+            "forms": ["firmo", "firmare", "firmavi", "firmatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["bear", "carry", "manage", "conduct"],
+            "forms": ["gero", "gerere", "gessi", "gestum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["sail", "navigate"],
+            "forms": ["navigo", "navigare", "navigavi", "navigatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["judge", "decide", "declare"],
+            "forms": ["iudico", "iudicare", "iudicavi", "iudicatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["know"],
+            "forms": ["scio", "scire", "scivi", "scitum"],
+            "conjugation": "4th"
+        },
+        {
+            "definition": ["come"],
+            "forms": ["venio", "venire", "veni", "ventum"],
+            "conjugation": "4th"
+        },
+        {
+            "definition": ["arrive", "come to"],
+            "forms": ["advenio", "advenire", "adveni", "adventum"],
+            "conjugation": "4th"
+        },
+        {
+            "definition": ["abandon", "leave behind"],
+            "forms": ["relinquo", "relinquere", "reliqui", "relictum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["drag", "draw", "haul"],
+            "forms": ["traho", "trahere", "traxi", "tractum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["hear", "listen"],
+            "forms": ["audio", "audire", "audivi", "auditum"],
+            "conjugation": "4th"
+        },
+        {
+            "definition": ["assemble", "meet"],
+            "forms": ["convenio", "convenire", "conveni", "conventum"],
+            "conjugation": "4th",
+            "context": "Convenio cum amici in villa."
+        },
+        {
+            "definition": ["agree"],
+            "forms": ["convenio", "convenire", "conveni", "conventum"],
+            "conjugation": "4th",
+            "context": "Convenio, sed non puto causam bonam esse."
+        },
+        {
+            "definition": ["press", "pursue", "overwhelm"],
+            "forms": ["premo", "premere", "pressi", "pressum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["break", "shatter"],
+            "forms": ["frango", "frangere", "fregi", "fractum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["find", "discover"],
+            "forms": ["invenio", "invenire", "inveni", "inventum"],
+            "conjugation": "4th"
+        },
+        {
+            "definition": ["drive", "do", "act"],
+            "forms": ["ago", "agere", "egi", "actum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["die", "fall", "be killed"],
+            "forms": ["cado", "cadere", "cecidi", "casum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["learn", "know"],
+            "forms": ["nosco", "noscere", "novi", "notum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["arrive", "come to", "reach"],
+            "forms": ["pervenio", "pervenire", "perveni", "perventum"],
+            "conjugation": "4th"
+        },
+        {
+            "definition": ["seize", "take", "capture"],
+            "forms": ["capio", "capere", "cepi", "captum"],
+            "conjugation": "3rd-io"
+        },
+        {
+            "definition": ["fight"],
+            "forms": ["pugno", "pugnare", "pugnavi", "pugnatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["do", "make"],
+            "forms": ["facio", "facere", "feci", "factum"],
+            "conjugation": "3rd-io"
+        },
+        {
+            "definition": ["err", "make a mistake", "be mistaken", "wander"],
+            "forms": ["erro", "errare", "erravi", "erratum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["praise"],
+            "forms": ["laudo", "laudare", "laudavi", "laudatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["remind", "advise", "warn"],
+            "forms": ["moneo", "monere", "monui", "monitum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["conserve", "preserve", "maintain"],
+            "forms": ["conservo", "conservare", "conservavi", "conservatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["frighten", "terrify"],
+            "forms": ["terreo", "terrere", "terrui", "territum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["be strong", "have power", "be well"],
+            "forms": ["valeo", "valere", "valui", "valiturum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["satisfy"],
+            "forms": ["satio", "satiare", "satiavi", "satiatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["help", "aid", "assist", "please"],
+            "forms": ["iuvo", "iuvare", "iuvavi", "iuvatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["dine"],
+            "forms": ["ceno", "cenare", "cenavi", "cenatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["blame", "censure"],
+            "forms": ["culpo", "culpare", "culpavi", "culpatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["surpass", "be above", "conquer", "overcome"],
+            "forms": ["supero", "superare", "superavi", "superatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["bear", "endure", "tolerate"],
+            "forms": ["tolero", "tolerare", "toleravi", "toleratum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["dare"],
+            "forms": ["audeo", "audere", "","ausus sum"],
+            "conjugation": "2nd"
+        },
+        {
+            "definition": ["murder", "kill"],
+            "forms": ["neco", "necare", "necavi", "necatum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["demonstrate", "show"],
+            "forms": ["demonstro", "demonstrare", "demonstravi", "demonstratum"],
+            "conjugation": "1st"
+        },
+        {
+            "definition": ["write", "compose"],
+            "forms": ["scribo", "scribere", "scripsi", "scriptum"],
+            "conjugation": "3rd"
+        },
+        {
+            "definition": ["learn"],
+            "forms": ["disco", "discere", "didici", "discitum"],
+            "conjugation": "3rd"
+        }
+    ],
+    "adjective": [
+        {
+            "definition": ["good"],
+            "forms": ["bonus", "bona", "bonum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["bad"],
+            "forms": ["malus", "mala", "malum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["free"],
+            "forms": ["liber", "libera", "liberum"],
+            "declension": "1st/2nd",
+            "context": ["liber vir ambulo ex vinculis."]
+        },
+        {
+            "definition": ["wretched", "sad", "miserable"],
+            "forms": ["miser", "misera", "miserum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["beautiful"],
+            "forms": ["pulcher", "pulchra", "pulchrum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["friendly"],
+            "forms": ["amicus", "amica", "amicum"],
+            "declension": "1st/2nd",
+            "context": "Amicus puer dat donum."
+        },
+        {
+            "definition": ["bad"],
+            "forms": ["malus", "mala", "malum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["my", "mine"],
+            "forms": ["meus", "mea", "meum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["our", "ours"],
+            "forms": ["noster", "nostra", "nostrum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["your", "yours"],
+            "forms": ["tuus", "tua", "tuum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["y'all's"],
+            "forms": ["vester", "vestra", "vestrum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["just", "fair", "lawful", "legitimate", "open"],
+            "forms": ["iustus", "iusta", "iustum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["none", "not any", "no"],
+            "forms": ["nullus", "nulla", "nullum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["savage", "cruel", "fierce"],
+            "forms": ["saevus", "saeva", "saevum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["other", "alternative", "alternate"],
+            "forms": ["alter", "altera", "alterum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["right", "on the right"],
+            "forms": ["dexter", "dextra", "dextrum"],
+            "declension": "1st/2nd",
+            "context": "Ager dexter non est pulcher; ager sinister est pulcher."
+        },
+        {
+            "definition": ["left", "on the left"],
+            "forms": ["sinister", "sinistra", "sinistrum"],
+            "declension": "1st/2nd",
+            "context": "Ager dexter non est pulcher; ager sinister est pulcher."
+        },
+        {
+            "definition": ["skillful", "handy", "favorable"],
+            "forms": ["dexter", "dextra", "dextrum"],
+            "declension": "1st/2nd",
+            "context": "Dexter vir potest facere arma."
+        },
+        {
+            "definition": ["wrong", "unfavorable", "perverse"],
+            "forms": ["sinister", "sinistra", "sinistrum"],
+            "declension": "1st/2nd",
+            "context": "Dolus est sinister."
+        },
+        {
+            "definition": ["new", "fresh", "young"],
+            "forms": ["novus", "nova", "novum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["tall", "high", "deep"],
+            "forms": ["altus", "alta", "altum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["wild", "fierce"],
+            "forms": ["ferus", "fera", "ferum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["any", "anyone"],
+            "forms": ["ullus", "ulla", "ullum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["large", "big", "great", "important"],
+            "forms": ["magnus", "magna", "magnum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["happy", "glad", "joyful"],
+            "forms": ["laetus", "laeta", "laetum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["well-known", "familiar", "notable", "famous"],
+            "forms": ["notus", "nota", "notum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["first"],
+            "forms": ["primus", "prima", "primum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["one", "alone", "single"],
+            "forms": ["unus", "una", "unum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["famous", "distinguished", "bright"],
+            "forms": ["praeclarus", "praeclara", "praeclarum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["Roman"],
+            "forms": ["Romanus", "Romana", "Romanum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["above"],
+            "forms": ["superus", "supera", "superum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["such", "much", "so great"],
+            "forms": ["tantus", "tanta", "tantum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["serious", "strict", "severe"],
+            "forms": ["severus", "severa", "severum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["sharp", "fierce", "pointed", "piercing"],
+            "forms": ["acer", "acris", "acre"],
+            "declension": "3rd",
+            "termination": 3
+        },
+        {
+            "definition": ["famous", "celebrated", "renowned", "well-known"],
+            "forms": ["celeber", "celebris", "celebre"],
+            "declension": "3rd",
+            "termination": 3
+        },
+        {
+            "definition": ["ancient", "antique"],
+            "forms": ["antiquus", "antiqua", "antiquum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["greedy", "avaricious"],
+            "forms": ["avarus", "avara", "avarum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["few"],
+            "forms": ["paucus", "pauca", "paucum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["pretty", "handsome", "charming"],
+            "forms": ["bellus", "bella", "bellum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["human", "humane", "kind"],
+            "forms": ["humanus", "humana", "humanum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["small"],
+            "forms": ["parvus", "parva", "parvum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["foolish"],
+            "forms": ["stultus", "stulta", "stultum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["true", "real", "proper"],
+            "forms": ["verus", "vera", "verum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["sound", "healthy", "sane"],
+            "forms": ["sanus", "sana", "sanum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["Greek"],
+            "forms": ["Graecus", "Graeca", "Graecum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["perpetual", "lasting", "continuous"],
+            "forms": ["perpetuus", "perpetua", "perpetuum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["full", "abundant", "generous"],
+            "forms": ["plenus", "plena", "plenum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["safe", "sound"],
+            "forms": ["salvus", "salva", "salvum"],
+            "declension": "1st/2nd"
+        },
+        {
+            "definition": ["second"],
+            "forms": ["secundus", "secunda", "secundum"],
+            "declension": "1st/2nd"
+        }
+    ],
+    "preposition": [
+        {
+            "definition": ["with"],
+            "forms": ["cum"],
+            "case": "abl"
+        },
+        {
+            "definition": ["in", "on"],
+            "forms": ["in"],
+            "case": "abl",
+            "context": ["habito in urbe"]
+        },
+        {
+            "definition": ["into", "onto"],
+            "forms": ["in"],
+            "case": "acc",
+            "context": ["ambulo in villam"]
+        },
+        {
+            "definition": ["to", "toward"],
+            "forms": ["ad"],
+            "case": "acc"
+        },
+        {
+            "definition": ["from", "by"],
+            "forms": ["a", "ab", "abs"],
+            "case": "abl"
+        },
+        {
+            "definition": ["through"],
+            "forms": ["per"],
+            "case": "acc"
+        },
+        {
+            "definition": ["out of", "from"],
+            "forms": ["e", "ex"],
+            "case": "abl"
+        },
+        {
+            "definition": ["about", "concerning", "down from"],
+            "forms": ["de"],
+            "case": "abl"
+        },
+        {
+            "definition": ["without"],
+            "forms": ["sine"],
+            "case": "abl"
+        },
+        {
+            "definition": ["because", "because of", "on account of"],
+            "forms": ["propter"],
+            "case": "acc"
+        },
+        {
+            "definition": ["against", "opposite", "facing"],
+            "forms": ["contra"],
+            "case": "acc",
+            "context": "Sto contra villam."
+        },
+        {
+            "definition": ["after"],
+            "forms": ["post"],
+            "case": "acc",
+            "context": "Post annum, populi bellum intrant."
+        },
+        {
+            "definition": ["under", "close to", "up under"],
+            "forms": ["sub"],
+            "case": "acc",
+            "context": "Ambulo sub caelum."
+        },
+        {
+            "definition": ["under", "close to", "up under"],
+            "forms": ["sub"],
+            "case": "abl",
+            "context": "Maneo sub caelo."
+        }
+    ],
+    "conjunction": [
+        {
+            "definition": ["and", "even", "also"],
+            "forms": ["et"]
+        },
+        {
+            "definition": ["but"],
+            "forms": ["sed"]
+        },
+        {
+            "definition": ["but", "however", "moreover"],
+            "forms": ["autem"]
+        },
+        {
+            "definition": ["and so", "therefore"],
+            "forms": ["itaque"]
+        },
+        {
+            "definition": ["if"],
+            "forms": ["si"]
+        },
+        {
+            "definition": ["or"],
+            "forms": ["vel"]
+        },
+        {
+            "definition": ["for", "in fact", "indeed"],
+            "forms": ["nam"]
+        },
+        {
+            "definition": ["while", "until", "provided that"],
+            "forms": ["dum"]
+        },
+        {
+            "definition": ["therefore", "consequently"],
+            "forms": ["igitur"],
+            "special": "postpositive"
+        }
+    ],
+    "adverb": [
+        {
+            "definition": ["well"],
+            "forms": ["bene"]
+        },
+        {
+            "definition": ["very"],
+            "forms": ["valde"]
+        },
+        {
+            "definition": ["not"],
+            "forms": ["non"]
+        },
+        {
+            "definition": ["now"],
+            "forms": ["nunc"]
+        },
+        {
+            "definition": ["always"],
+            "forms": ["semper"]
+        },
+        {
+            "definition": ["often"],
+            "forms": ["saepe"]
+        },
+        {
+            "definition": ["thus", "in this way", "in such a way"],
+            "forms": ["sic"]
+        },
+        {
+            "definition": ["afterwards", "afterward", "after"],
+            "forms": ["posteam"]
+        },
+        {
+            "definition": ["therefore", "well", "then", "now"],
+            "forms": ["ergo"]
+        },
+        {
+            "definition": ["here", "in this place"],
+            "forms": ["hic"]
+        },
+        {
+            "definition": ["for a long time"],
+            "forms": ["diu"]
+        },
+        {
+            "definition": ["more", "to a greater extent"],
+            "forms": ["magis"]
+        },
+        {
+            "definition": ["where", "when", "in what place"],
+            "forms": ["ubi"]
+        },
+        {
+            "definition": ["far", "far off", "a long way"],
+            "forms": ["longe"]
+        },
+        {
+            "definition": ["also", "too", "likewise"],
+            "forms": ["quoque"]
+        },
+        {
+            "definition": ["then", "next"],
+            "forms": ["deinde"]
+        },
+        {
+            "definition": ["now", "already"],
+            "forms": ["iam"]
+        },
+        {
+            "definition": ["against", "opposite", "facing"],
+            "forms": ["contra"],
+            "context": "Pugno contra."
+        },
+        {
+            "definition": ["then", "at that time"],
+            "forms": ["tunc"]
+        },
+        {
+            "definition": ["later"],
+            "forms": ["post"],
+            "context": "Faciam post."
+        },
+        {
+            "definition": ["today"],
+            "forms": ["hodie"]
+        },
+        {
+            "definition": ["tomorrow"],
+            "forms": ["cras"]
+        },
+        {
+            "definition": ["yesterday"],
+            "forms": ["heri"]
+        },
+        {
+            "definition": ["when"],
+            "forms": ["quando"]
+        },
+        {
+            "definition": ["enough"],
+            "forms": ["satis"]
+        },
+        {
+            "definition": ["there"],
+            "forms": ["ibi"]
+        },
+        {
+            "definition": ["because", "therefore", "wherefore", "why"],
+            "forms": ["quare"]
+        },
+        {
+            "definition": ["never"],
+            "forms": ["numquam"]
+        },
+        {
+            "definition": ["nevertheless", "still"],
+            "forms": ["tamen"]
+        }
+    ]
+}
