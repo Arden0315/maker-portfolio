@@ -23,7 +23,7 @@ OSMnx 2.2.0.
 | Path | Content |
 |---|---|
 | `data/franklin_county_network.graphml` | Road network. The same file zipped as `data/franklin_county_network.zip` also works. |
-| `data/frta-ma-us-2/` | Unzipped FRTA GTFS feed (`stops.txt`, `stop_times.txt`, `trips.txt`, `routes.txt`) |
+| `data/frta-ma-us/` | Unzipped FRTA GTFS feed (`stops.txt`, `stop_times.txt`, `trips.txt`, `routes.txt`) |
 
 If the road network is missing, the script builds it from OpenStreetMap. A new
 network or a newer GTFS feed can change the results slightly.
